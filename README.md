@@ -18,7 +18,7 @@ The platform aims to simplify sports venue discovery and booking through a user-
 - 📱 Responsive user interface
 - 🔗 REST API integration between frontend and backend
 
-> Note: Update this feature list to match the features currently implemented in your application.
+> Note: Update this feature list to match the features currently implemented in your application.!
 
 ## 🧰 Tech Stack!
 
